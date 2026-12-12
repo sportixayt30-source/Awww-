@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Sorry Card</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    padding: 24px; font-family: Georgia, 'Times New Roman', serif;
+    background: radial-gradient(circle at top, #fff0f4, #f8dce7 55%, #e9c6d7);
+    color: #583747;
+  }
+  .card {
+    width: min(100%, 560px); padding: 38px 30px; text-align: center;
+    background: rgba(255,255,255,.88); border: 1px solid #f2c8d8;
+    border-radius: 26px; box-shadow: 0 18px 55px rgba(112,49,77,.18);
+    position: relative; overflow: hidden;
+  }
+  .card:before, .card:after {
+    content: "♡"; position: absolute; color: #f0b4c9; opacity: .5;
+    font-size: 76px;
+  }
+  .card:before { top: 8px; left: 15px; transform: rotate(-18deg); }
+  .card:after { bottom: 2px; right: 18px; transform: rotate(18deg); }
+  .heart { font-size: 42px; color: #d76b91; margin-bottom: 8px; }
+  h1 { margin: 8px 0 18px; font-size: clamp(2.1rem, 8vw, 3rem); color: #a8446c; }
+  .subtitle { font: 600  .88rem Arial, sans-serif; letter-spacing: 3px; text-transform: uppercase; color: #bd7894; }
+  p { font-size: 1.12rem; line-height: 1.85; margin: 0 auto 22px; max-width: 440px; }
+  .praise { color: #a8446c; font-style: italic; }
+  .signature { margin-top: 28px; font-size: 1.25rem; color: #963d64; }
+  .signature strong { display: block; margin-top: 8px; font-size: 1.45rem; }
+  .small { font: .85rem Arial, sans-serif; color: #a77b8d; margin-top: 24px; }
+  @media (max-width: 420px) { .card { padding: 32px 21px; } p { font-size: 1.03rem; } }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="heart">♡</div>
+    <div class="subtitle">A little note from me</div>
+    <h1>I'm Sorry</h1>
+    <p>
+      I know sometimes I hurt you and your feelings, and I'm truly sorry for that.
+      Please forgive me. You are the best female friend I have ever had.
+      You are genuinely amazing, kind, special, and beautiful inside and out.
+      Your smile, your nature, and the way you make ordinary moments better
+      make you one of a kind. You deserve all the happiness in the world.
+      You mean so much to me, and you add so much meaning to my life.
+      I'm grateful to have you as my friend. I love you, and I hope you can
+      forgive me. I'll try to be more thoughtful with your feelings.
+    </p>
+    <p class="praise">Never forget how wonderful and irreplaceable you are. ♡</p>
+    <div class="signature">Yours,</div>
+    <div class="signature"><strong>Atharv Tyagi</strong></div>
+    <div class="small">Made with sincerity ♡</div>
+  </main>
+</body>
+</html>
